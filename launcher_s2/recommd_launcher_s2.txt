@@ -65,64 +65,64 @@
     ],
     "vod": [
         {
-            "sid": "126526",
-            "showname": "Amor Possível Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794562382006.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1794906796232.jpg"
+            "sid": "126909",
+            "showname": "La última semana de Jesús Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795400221343.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589573847.jpg"
         },
         {
-            "sid": "126558",
-            "showname": "A Arte de Ser Heumann Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794574742029.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1794906860576.jpg"
+            "sid": "126832",
+            "showname": "Tipo Irmãs Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795225982130.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589698786.jpg"
         },
         {
-            "sid": "126542",
-            "showname": "Santo António - O Casamenteiro de Lisboa",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794568202096.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1794906957116.jpg"
+            "sid": "126828",
+            "showname": "Perfeitos Mentirosos Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795176361746.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589937516.jpg"
         },
         {
-            "sid": "126643",
-            "showname": "No Limite da Justiça Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794741661532.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1794908625815.jpg"
+            "sid": "126906",
+            "showname": "A Fabulosa Máquina do Tempo Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795399562229.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589960743.jpg"
         },
         {
-            "sid": "126642",
-            "showname": "El vestido Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794741482054.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1794913469866.jpg"
+            "sid": "126925",
+            "showname": "Galinha Pintadinha: O Filme Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795479361435.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795590045797.jpg"
         },
         {
-            "sid": "126529",
-            "showname": "Arcanjo Renegado 5ª Temporada Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794563222310.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1794907409229.jpg"
+            "sid": "126827",
+            "showname": "Aeroporto: Área Restrita 8ª Temporada Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795174981442.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795588770514.jpg"
         },
         {
-            "sid": "126560",
-            "showname": "A Idade Dourada 4ª Temporada Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794575521461.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1794907442863.jpg"
+            "sid": "126893",
+            "showname": "Entre os Nossos Passos 1ª Temporada Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795356421810.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795588813089.jpg"
         },
         {
-            "sid": "126562",
-            "showname": "Fantasmas 6ª Temporada Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794577442081.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1794907596963.jpg"
+            "sid": "126787",
+            "showname": "A Imperatriz Se Casou Novamente 1ª Temporada Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795093742111.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589187249.jpg"
         },
         {
-            "sid": "126566",
-            "showname": "12 12 12 1ª Temporada Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794626761555.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1794908450006.jpg"
+            "sid": "126851",
+            "showname": "Yellowjackets 4ª Temporada Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795231741719.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795588993154.jpg"
         },
         {
-            "sid": "126682",
-            "showname": "The Chosen: Os Escolhidos 6ª Temporada Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794843361621.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1794908513086.jpg"
+            "sid": "126732",
+            "showname": "Entrevista com o Vampiro de Anne Rice 2ª Temporada Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794975122093.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589260851.jpg"
         }
     ]
 }
