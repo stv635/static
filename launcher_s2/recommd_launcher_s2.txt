@@ -65,64 +65,64 @@
     ],
     "vod": [
         {
-            "sid": "126909",
-            "showname": "La última semana de Jesús Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795400221343.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589573847.jpg"
+            "sid": "127099",
+            "showname": "Star Wars: O Mandaloriano e Grogu Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795939621890.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1796111721157.jpg"
         },
         {
-            "sid": "126832",
-            "showname": "Tipo Irmãs Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795225982130.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589698786.jpg"
+            "sid": "127019",
+            "showname": "Street Fighter Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795773061624.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1796111781568.jpg"
         },
         {
-            "sid": "126828",
-            "showname": "Perfeitos Mentirosos Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795176361746.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589937516.jpg"
+            "sid": "127046",
+            "showname": "Quasímodo: A Alma de Paris Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795851422267.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1796111848168.jpg"
         },
         {
-            "sid": "126906",
-            "showname": "A Fabulosa Máquina do Tempo Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795399562229.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589960743.jpg"
+            "sid": "127114",
+            "showname": "Holiday Ever After: A Disney World Wish Come True Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1796001189594.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1796111894155.jpg"
         },
         {
-            "sid": "126925",
-            "showname": "Galinha Pintadinha: O Filme Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795479361435.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795590045797.jpg"
+            "sid": "127101",
+            "showname": "Protocolo de Extermínio Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795940221926.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1796111956885.jpg"
         },
         {
-            "sid": "126827",
-            "showname": "Aeroporto: Área Restrita 8ª Temporada Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795174981442.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795588770514.jpg"
+            "sid": "127103",
+            "showname": "Gènesi 1ª Temporada Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795940521682.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1796112350434.jpg"
         },
         {
-            "sid": "126893",
-            "showname": "Entre os Nossos Passos 1ª Temporada Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795356421810.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795588813089.jpg"
+            "sid": "127085",
+            "showname": "ESTRADA DAS LÁGRIMAS 1ª Temporada Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795920661704.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1796112384441.jpg"
         },
         {
-            "sid": "126787",
-            "showname": "A Imperatriz Se Casou Novamente 1ª Temporada Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795093742111.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589187249.jpg"
+            "sid": "126951",
+            "showname": "Blade Runner 2099 1ª Temporada Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795659961896.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1796112530512.jpg"
         },
         {
-            "sid": "126851",
-            "showname": "Yellowjackets 4ª Temporada Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795231741719.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795588993154.jpg"
+            "sid": "126961",
+            "showname": "A Imperatriz 3ª Temporada Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795664821882.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1796112558781.jpg"
         },
         {
-            "sid": "126732",
-            "showname": "Entrevista com o Vampiro de Anne Rice 2ª Temporada Dublado",
-            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1794975122093.jpg",
-            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1795589260851.jpg"
+            "sid": "127038",
+            "showname": "Ilhados com a Sogra 4ª Temporada Dublado",
+            "logo_s": "http://vodpic.pmkifisdsa.cyou/pic/1795787521348.jpg",
+            "logo_b": "http://vodpic.pmkifisdsa.cyou/pic/1796112610610.jpg"
         }
     ]
 }
